@@ -19,21 +19,21 @@
         siteImage:
           "https://manyushiba.com/wp-content/uploads/2025/07/cropped-GCVXiwda0AAJvpe-modified-scaled-1.png",
         hash: "0xcomingsoon",
-        linkTelegram: "https://t.me/KobeShibaDog",
-        linkTwitter: "https://x.com/KobetheShibaETH",
+        linkTelegram: "https://t.me/kobeshibabnb",
+        linkTwitter: "https://x.com/kobeshibabnb",
         linkInstagram: "https://www.instagram.com/kobee.shiba",
         linkTiktok: "https://www.tiktok.com/@kobee.shiba",
         linkYoutube: "https://www.youtube.com/@Kobeshiba",
         linkGithub: "https://github.com",
         linkMedium: "https://medium.com",
         linkDexscreener:
-          "https://dexscreener.com/ethereum/0xcomingsoon",
+          "https://dexscreener.com/bsc/0xcomingsoon",
         linkDextools:
-          "https://dextools.io/app/en/ether/pair-explorer/0xcomingsoon",
+          "https://dextools.io/app/en/bnb/pair-explorer/0xcomingsoon",
         linkUniswap:
-          "https://www.sushi.com/ethereum/swap?token0=NATIVE&token1=0xcomingsoon",
+          "https://pancakeswap.finance/swap?outputCurrency=0xcomingsoon",
         linkCoingecko:
-          "https://dextools.io/app/en/ether/pair-explorer/0xcomingsoon",
+          "https://dextools.io/app/en/bnb/pair-explorer/0xcomingsoon",
         linkCmc: "https://coinmarketcap.com/currencies/manyu-ethereum/",
         linkKucoin: "https://www.kucoin.com/trade/KOBE-USDT",
         linkMexc: "https://www.mexc.com/exchange/MANYU_USDT",
@@ -46,7 +46,7 @@
         linkKcex: "https://www.kcex.com/exchange/MANYUETH_USDT",
         linkBingx: "https://bingx.com/en/spot/MANYUUSDT",
         linkEtherscan:
-          "https://etherscan.io/address/0xcomingsoon",
+          "https://bscscan.com/address/0xcomingsoon",
       };
     },
     2878: (e, t, a) => {
